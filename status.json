@@ -1,14 +1,14 @@
 {
-  "updatedAtBeijing": "2026-11-30 15:56",
-  "runAtBeijing": "2026-11-30 21:58",
-  "updatedAtUtc": "2026-11-30T07:56:55.145Z",
-  "runAtUtc": "2026-11-30T13:58:28.599Z",
+  "updatedAtBeijing": "2026-12-01 05:14",
+  "runAtBeijing": "2026-12-01 05:14",
+  "updatedAtUtc": "2026-11-30T21:14:27.607Z",
+  "runAtUtc": "2026-11-30T21:14:27.607Z",
   "upstreams": 5,
-  "before": 573476,
-  "after": 297883,
-  "subsumeRemoved": 6711,
+  "before": 575591,
+  "after": 298380,
+  "subsumeRemoved": 6694,
   "rawCovered": 69,
-  "block": 297141,
+  "block": 297638,
   "allow": 260,
   "raw": 482,
   "allowDropped": 146,
@@ -31,7 +31,7 @@
   "deadRules": 0,
   "badfilterKept": 0,
   "sharedSuffixKept": 5,
-  "skippedTotal": 6036,
+  "skippedTotal": 6037,
   "skipped": {
     "comment": 71,
     "regex": 415,
@@ -41,7 +41,7 @@
     "unsupported-modifier": 108,
     "no-anchor": 100,
     "regex-modifier": 3,
-    "invalid-domain": 92,
+    "invalid-domain": 93,
     "app-scoped": 18,
     "regex-allow": 12,
     "url-anchor": 7
@@ -49,9 +49,9 @@
   "failedSources": [],
   "sources": {
     "qy": 566,
-    "217heidai": 258042,
+    "217heidai": 257808,
     "antiad": 94427,
     "adgk": 3208,
-    "adguard-dns": 217233
+    "adguard-dns": 219582
   }
 }

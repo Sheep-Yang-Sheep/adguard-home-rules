@@ -41,16 +41,16 @@ https://ghfast.top/https://raw.githubusercontent.com/Sheep-Yang-Sheep/adguard-ho
 
 ## 二、当前状态
 
-- **本合集更新时间（北京时间）**：`2026-11-30 15:56` 周一
-- **上次自动任务运行时间（北京时间）**：`2026-11-30 21:58`
+- **本合集更新时间（北京时间）**：`2026-12-01 05:14` 周二
+- **上次自动任务运行时间（北京时间）**：`2026-12-01 05:14`
 
 | 指标 | 数值 |
 | --- | --- |
-| 合并前规则数（各上游合计，含重复） | 573,476 |
-| 去重后规则数 | 304,780 |
-| 被父域规则覆盖而移除的冗余规则 | 6,780 |
-| **合并后规则数** | **297,883** |
-| └ 屏蔽规则 | 297,141 |
+| 合并前规则数（各上游合计，含重复） | 575,591 |
+| 去重后规则数 | 305,260 |
+| 被父域规则覆盖而移除的冗余规则 | 6,763 |
+| **合并后规则数** | **298,380** |
+| └ 屏蔽规则 | 297,638 |
 | └ 白名单例外 `@@` | 260 |
 | └ 通配 / 特殊规则 | 482 |
 | 白名单因与黑名单冲突而失效（已剔除） | 146 |
@@ -64,7 +64,7 @@ https://ghfast.top/https://raw.githubusercontent.com/Sheep-Yang-Sheep/adguard-ho
 | └ 其中上游缺失、由人工补进屏蔽区 | 3 |
 | └ 上游 App 作用域规则（`$app=`，DNS 层无法表达，已丢弃） | 18 |
 | **实际不生效的屏蔽规则合计** | **0** |
-| 解析阶段丢弃的行（DNS 层无效） | 6,036 |
+| 解析阶段丢弃的行（DNS 层无效） | 6,037 |
 
 > 「本合集更新时间」只在规则内容真的发生变化时才刷新，「上次任务运行时间」由定时任务刷新，可据此判断自动任务是否正常。
 > 若「上次任务运行时间」超过 **12 小时**没动，说明自动任务真的停摆了，请到 Actions 页面查看失败原因。
@@ -78,9 +78,9 @@ https://ghfast.top/https://raw.githubusercontent.com/Sheep-Yang-Sheep/adguard-ho
 | # | 源 | 订阅地址 | 本次有效规则 |
 | --- | --- | --- | --- |
 | 1 | ADgk 手机去广告规则 | https://cdn.jsdelivr.net/gh/banbendalao/ADgk@latest/ADgk.txt | 3,208 |
-| 2 | AdGuard HostlistsRegistry filter_29 | https://adguardteam.github.io/HostlistsRegistry/assets/filter_29.txt | 217,233 |
+| 2 | AdGuard HostlistsRegistry filter_29 | https://adguardteam.github.io/HostlistsRegistry/assets/filter_29.txt | 219,582 |
 | 3 | QY Ads Rule | https://raw.githubusercontent.com/rssvcn/qy-Ads-Rule/main/black.txt | 566 |
-| 4 | 217heidai 广告过滤合并规则 | https://github.com/217heidai/adblockfilters/releases/download/rule/adblockdns.txt | 258,042 |
+| 4 | 217heidai 广告过滤合并规则 | https://github.com/217heidai/adblockfilters/releases/download/rule/adblockdns.txt | 257,808 |
 | 5 | anti-AD | https://anti-ad.net/easylist.txt | 94,427 |
 
 各源版权归原作者所有，请遵守各自的使用条款。

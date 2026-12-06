@@ -41,20 +41,20 @@ https://ghfast.top/https://raw.githubusercontent.com/Sheep-Yang-Sheep/adguard-ho
 
 ## 二、当前状态
 
-- **本合集更新时间（北京时间）**：`2026-12-06 09:01` 周日
-- **上次自动任务运行时间（北京时间）**：`2026-12-06 09:01`
+- **本合集更新时间（北京时间）**：`2026-12-06 16:57` 周日
+- **上次自动任务运行时间（北京时间）**：`2026-12-06 16:57`
 
 | 指标 | 数值 |
 | --- | --- |
-| 合并前规则数（各上游合计，含重复） | 588,435 |
-| 去重后规则数 | 317,696 |
-| 被父域规则覆盖而移除的冗余规则 | 7,092 |
-| **合并后规则数** | **310,487** |
-| └ 屏蔽规则 | 309,745 |
-| └ 白名单例外 `@@` | 260 |
+| 合并前规则数（各上游合计，含重复） | 600,508 |
+| 去重后规则数 | 329,661 |
+| 被父域规则覆盖而移除的冗余规则 | 7,317 |
+| **合并后规则数** | **322,226** |
+| └ 屏蔽规则 | 321,485 |
+| └ 白名单例外 `@@` | 259 |
 | └ 通配 / 特殊规则 | 482 |
-| 白名单因与黑名单冲突而失效（已剔除） | 146 |
-| └ 同域既屏蔽又放行 | 46 |
+| 白名单因与黑名单冲突而失效（已剔除） | 147 |
+| └ 同域既屏蔽又放行 | 47 |
 | └ 白名单位于被屏蔽父域之下 | 94 |
 | └ 白名单解开了黑名单里的子域 | 6 |
 | 因剔除白名单而恢复生效的屏蔽规则 | 13 |
@@ -78,9 +78,9 @@ https://ghfast.top/https://raw.githubusercontent.com/Sheep-Yang-Sheep/adguard-ho
 | # | 源 | 订阅地址 | 本次有效规则 |
 | --- | --- | --- | --- |
 | 1 | ADgk 手机去广告规则 | https://cdn.jsdelivr.net/gh/banbendalao/ADgk@latest/ADgk.txt | 3,208 |
-| 2 | AdGuard HostlistsRegistry filter_29 | https://adguardteam.github.io/HostlistsRegistry/assets/filter_29.txt | 221,412 |
+| 2 | AdGuard HostlistsRegistry filter_29 | https://adguardteam.github.io/HostlistsRegistry/assets/filter_29.txt | 221,488 |
 | 3 | QY Ads Rule | https://raw.githubusercontent.com/rssvcn/qy-Ads-Rule/main/black.txt | 566 |
-| 4 | 217heidai 广告过滤合并规则 | https://github.com/217heidai/adblockfilters/releases/download/rule/adblockdns.txt | 268,161 |
+| 4 | 217heidai 广告过滤合并规则 | https://github.com/217heidai/adblockfilters/releases/download/rule/adblockdns.txt | 280,158 |
 | 5 | anti-AD | https://anti-ad.net/easylist.txt | 95,088 |
 
 各源版权归原作者所有，请遵守各自的使用条款。
@@ -135,7 +135,7 @@ https://ghfast.top/https://raw.githubusercontent.com/Sheep-Yang-Sheep/adguard-ho
 - 拼多多商品图、高德定位、百度实时路况等**功能直接失效**
 - 微信支付 / 云闪付 / 手机银行**付款卡在「处理中」或提示系统繁忙**（收银台与风控网关被当成广告域拦掉）
 
-上游自带的 `@@` 例外本来是用来修这类误杀的，但本项目「黑名单优先」会把它整条剔除（本次合并共剔除 146 条），所以修不回来。
+上游自带的 `@@` 例外本来是用来修这类误杀的，但本项目「黑名单优先」会把它整条剔除（本次合并共剔除 147 条），所以修不回来。
 
 ### 5.1 它是什么
 

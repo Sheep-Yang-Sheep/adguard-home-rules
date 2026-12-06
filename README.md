@@ -41,16 +41,16 @@ https://ghfast.top/https://raw.githubusercontent.com/Sheep-Yang-Sheep/adguard-ho
 
 ## 二、当前状态
 
-- **本合集更新时间（北京时间）**：`2026-12-06 16:57` 周日
-- **上次自动任务运行时间（北京时间）**：`2026-12-06 21:15`
+- **本合集更新时间（北京时间）**：`2026-12-07 01:59` 周一
+- **上次自动任务运行时间（北京时间）**：`2026-12-07 01:59`
 
 | 指标 | 数值 |
 | --- | --- |
-| 合并前规则数（各上游合计，含重复） | 600,508 |
-| 去重后规则数 | 329,661 |
-| 被父域规则覆盖而移除的冗余规则 | 7,317 |
-| **合并后规则数** | **322,226** |
-| └ 屏蔽规则 | 321,485 |
+| 合并前规则数（各上游合计，含重复） | 600,055 |
+| 去重后规则数 | 327,612 |
+| 被父域规则覆盖而移除的冗余规则 | 7,306 |
+| **合并后规则数** | **320,188** |
+| └ 屏蔽规则 | 319,447 |
 | └ 白名单例外 `@@` | 259 |
 | └ 通配 / 特殊规则 | 482 |
 | 白名单因与黑名单冲突而失效（已剔除） | 147 |
@@ -78,9 +78,9 @@ https://ghfast.top/https://raw.githubusercontent.com/Sheep-Yang-Sheep/adguard-ho
 | # | 源 | 订阅地址 | 本次有效规则 |
 | --- | --- | --- | --- |
 | 1 | ADgk 手机去广告规则 | https://cdn.jsdelivr.net/gh/banbendalao/ADgk@latest/ADgk.txt | 3,208 |
-| 2 | AdGuard HostlistsRegistry filter_29 | https://adguardteam.github.io/HostlistsRegistry/assets/filter_29.txt | 221,488 |
+| 2 | AdGuard HostlistsRegistry filter_29 | https://adguardteam.github.io/HostlistsRegistry/assets/filter_29.txt | 221,629 |
 | 3 | QY Ads Rule | https://raw.githubusercontent.com/rssvcn/qy-Ads-Rule/main/black.txt | 566 |
-| 4 | 217heidai 广告过滤合并规则 | https://github.com/217heidai/adblockfilters/releases/download/rule/adblockdns.txt | 280,158 |
+| 4 | 217heidai 广告过滤合并规则 | https://github.com/217heidai/adblockfilters/releases/download/rule/adblockdns.txt | 279,564 |
 | 5 | anti-AD | https://anti-ad.net/easylist.txt | 95,088 |
 
 各源版权归原作者所有，请遵守各自的使用条款。

@@ -41,25 +41,25 @@ https://ghfast.top/https://raw.githubusercontent.com/Sheep-Yang-Sheep/adguard-ho
 
 ## 二、当前状态
 
-- **本合集更新时间（北京时间）**：`2026-12-11 03:30` 周五
-- **上次自动任务运行时间（北京时间）**：`2026-12-11 03:30`
+- **本合集更新时间（北京时间）**：`2026-12-11 18:07` 周五
+- **上次自动任务运行时间（北京时间）**：`2026-12-11 18:07`
 
 | 指标 | 数值 |
 | --- | --- |
-| 合并前规则数（各上游合计，含重复） | 603,516 |
-| 去重后规则数 | 327,344 |
-| 被父域规则覆盖而移除的冗余规则 | 7,391 |
-| **合并后规则数** | **319,835** |
-| └ 屏蔽规则 | 319,094 |
+| 合并前规则数（各上游合计，含重复） | 601,749 |
+| 去重后规则数 | 325,191 |
+| 被父域规则覆盖而移除的冗余规则 | 7,881 |
+| **合并后规则数** | **317,193** |
+| └ 屏蔽规则 | 316,451 |
 | └ 白名单例外 `@@` | 259 |
-| └ 通配 / 特殊规则 | 482 |
+| └ 通配 / 特殊规则 | 483 |
 | 白名单因与黑名单冲突而失效（已剔除） | 147 |
 | └ 同域既屏蔽又放行 | 47 |
 | └ 白名单位于被屏蔽父域之下 | 94 |
 | └ 白名单解开了黑名单里的子域 | 6 |
 | 因剔除白名单而恢复生效的屏蔽规则 | 13 |
 | **强制白名单条目（`allowlist.txt`）** | **77** |
-| └ 其中命中上游屏蔽、已移除对应屏蔽规则 | 46（移除 50 条） |
+| └ 其中命中上游屏蔽、已移除对应屏蔽规则 | 46（移除 49 条） |
 | **强制黑名单条目（`denylist.txt`）** | **11** |
 | └ 其中上游缺失、由人工补进屏蔽区 | 3 |
 | └ 上游 App 作用域规则（`$app=`，DNS 层无法表达，已丢弃） | 18 |
@@ -78,10 +78,10 @@ https://ghfast.top/https://raw.githubusercontent.com/Sheep-Yang-Sheep/adguard-ho
 | # | 源 | 订阅地址 | 本次有效规则 |
 | --- | --- | --- | --- |
 | 1 | ADgk 手机去广告规则 | https://cdn.jsdelivr.net/gh/banbendalao/ADgk@latest/ADgk.txt | 3,208 |
-| 2 | AdGuard HostlistsRegistry filter_29 | https://adguardteam.github.io/HostlistsRegistry/assets/filter_29.txt | 224,111 |
+| 2 | AdGuard HostlistsRegistry filter_29 | https://adguardteam.github.io/HostlistsRegistry/assets/filter_29.txt | 224,397 |
 | 3 | QY Ads Rule | https://raw.githubusercontent.com/rssvcn/qy-Ads-Rule/main/black.txt | 566 |
-| 4 | 217heidai 广告过滤合并规则 | https://github.com/217heidai/adblockfilters/releases/download/rule/adblockdns.txt | 279,291 |
-| 5 | anti-AD | https://anti-ad.net/easylist.txt | 96,340 |
+| 4 | 217heidai 广告过滤合并规则 | https://github.com/217heidai/adblockfilters/releases/download/rule/adblockdns.txt | 276,167 |
+| 5 | anti-AD | https://anti-ad.net/easylist.txt | 97,411 |
 
 各源版权归原作者所有，请遵守各自的使用条款。
 
@@ -145,7 +145,7 @@ https://ghfast.top/https://raw.githubusercontent.com/Sheep-Yang-Sheep/adguard-ho
 - **覆盖到的屏蔽规则会被直接删除** —— 产物里只剩一条 `@@||域名^`，不会出现「既屏蔽又放行」的自相矛盾，也不会被统计成「不生效的屏蔽规则」；
 - **优先级最高** —— `@@` 例外在 AdGuard Home 里本就压过普通屏蔽规则（只有带 `$important` 的屏蔽规则能压过它，本项目会把这类规则一并删除）。
 
-合并时对每个强制白名单域名 D，会删掉所有「等于 D 或以 `.D` 结尾」的屏蔽规则，然后写出一条 `@@||D^`。当前共 77 条，其中 46 条真的命中了上游屏蔽，一共移除 50 条误杀规则。
+合并时对每个强制白名单域名 D，会删掉所有「等于 D 或以 `.D` 结尾」的屏蔽规则，然后写出一条 `@@||D^`。当前共 77 条，其中 46 条真的命中了上游屏蔽，一共移除 49 条误杀规则。
 
 ### 5.2 为什么不会被自动任务覆盖
 

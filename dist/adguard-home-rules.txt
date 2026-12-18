@@ -3,19 +3,19 @@
 ! Homepage: https://github.com/Sheep-Yang-Sheep/adguard-home-rules
 !
 ! ================= 更新时间 =================
-! 本合集更新时间（北京时间 UTC+8）: 2026-12-18 22:54
+! 本合集更新时间（北京时间 UTC+8）: 2026-12-19 03:50
 ! 说明: 以上时间仅在规则内容实际发生变化时刷新；无变化时不重写本文件。
 !
 ! ================= 规则统计 =================
-! 合并前规则数（各上游合计，含重复）: 610,409
-! 去重后规则数: 330,642
-!   其中屏蔽规则去重后: 329,759
+! 合并前规则数（各上游合计，含重复）: 610,498
+! 去重后规则数: 330,674
+!   其中屏蔽规则去重后: 329,791
 !   其中白名单例外去重后: 330
 !   其中通配/特殊规则去重后: 553
 ! 被父域规则覆盖而移除的冗余规则: 7,864
 !   其中子域规则: 7,795 · 通配规则: 69
-! 合并后规则数: 322,660
-!   其中屏蔽规则: 321,917
+! 合并后规则数: 322,692
+!   其中屏蔽规则: 321,949
 !   其中白名单例外: 259
 !   其中通配/特殊规则: 484
 ! 白名单例外去重后共 330 条，其中 147 条因与黑名单冲突被执行「黑名单优先」剔除
@@ -43,7 +43,7 @@
 ! 2. AdGuard HostlistsRegistry filter_29
 !    https://adguardteam.github.io/HostlistsRegistry/assets/filter_29.txt
 !    主页 https://github.com/AdguardTeam/HostlistsRegistry
-!    本次解析有效规则 228,734 条
+!    本次解析有效规则 228,823 条
 ! 3. QY Ads Rule
 !    https://raw.githubusercontent.com/rssvcn/qy-Ads-Rule/main/black.txt
 !    主页 https://github.com/rssvcn/qy-Ads-Rule
@@ -2748,6 +2748,7 @@
 ||1jk5qcsjzo.data.adobedc.net^
 ||1jlbewhnp5.com^
 ||1jpbh5iht.de^
+||1jvq7rk6wqg2mzq6jnimmntmut.cfd^
 ||1jzocofm4.com^
 ||1k1bd77k9.com^
 ||1k2uh20wr.com^
@@ -10717,6 +10718,7 @@
 ||abilityscale.com^
 ||abilitytoucan.com^
 ||abilityworkout.com^
+||abimagecdn.com^
 ||abingtonkia.com^
 ||abit.ly^
 ||abjectattempt.com^
@@ -13473,6 +13475,7 @@
 ||ada8.ampleur.jp^
 ||adablog69.com^
 ||adabra.com^
+||adabykkvmgoxj.space^
 ||adacado.com^
 ||adaccount.csdn.net^
 ||adaction.de^
@@ -24432,6 +24435,7 @@
 ||amyrinbitume.com^
 ||amzbr.com^
 ||amzfepdudlyvb.site^
+||amzjqvocfkvsf.site^
 ||amzn-aurbvviojo.s3.ap-southeast-2.amazonaws.com^
 ||amzn-crugriufrvs.s3.ap-southeast-2.amazonaws.com^
 ||amzn-defrvdfcss.s3.ap-southeast-2.amazonaws.com^
@@ -39155,6 +39159,7 @@
 ||atraxio.com^
 ||atrdb.laeckerli-huus.ch^
 ||atrendsz.com^
+||atrepsykayasth.com^
 ||atresiaworker.click^
 ||atreslogisticandco.com^
 ||atresmedia.com.data.adobedc.net^
@@ -46933,6 +46938,7 @@
 ||blisscalendar.com^
 ||blisscleopatra.com^
 ||blissful-action.pro^
+||blissfulbackyard.com^
 ||blissfulcrescendo.com^
 ||blissfulisland.pro^
 ||blissfullagoon.com^
@@ -47102,6 +47108,7 @@
 ||bloha.net^
 ||blok.link^
 ||blokken-hoek.nl^
+||blokrxrmazqqj.space^
 ||blokstvs.xyz^
 ||bloktv.xyz^
 ||blondeopinion.com^
@@ -60060,6 +60067,7 @@
 ||clos-tresoriane.org^
 ||closablemardistiffness.com^
 ||close-report.pro^
+||close-touch.com^
 ||closealert.com^
 ||closedcows.com^
 ||closedferallag.com^
@@ -60358,6 +60366,7 @@
 ||cloudylinen.biz^
 ||cloudysoil.com^
 ||cloutypartim.com^
+||clovehall.com^
 ||clover-spin-casino.fr^
 ||clover-spin.fr^
 ||clover-spincasino.fr^
@@ -100783,6 +100792,7 @@
 ||fk54.su^
 ||fk5lv2qyqoclnk.rest^
 ||fk8k4t55e.com^
+||fkadzflqikzui.space^
 ||fkagiwda.in^
 ||fkakp.ekster.com^
 ||fkanei.madura.fr^
@@ -102943,6 +102953,7 @@
 ||fqtmywyncpzwl.space^
 ||fqtnrtpqlks.com^
 ||fqtvrcurgrstr.online^
+||fqtwpycdftycd.website^
 ||fqunwatxsrhbs.space^
 ||fqvvn.getlemonhead.com^
 ||fqvwalkffipfi.site^
@@ -104688,6 +104699,7 @@
 ||fvgywvnchmqgy.site^
 ||fvhdt.jodilomask.com^
 ||fvibcxczgkhmd.website^
+||fvigwvrlbzlds.online^
 ||fvilezyti.g-heat.co.uk^
 ||fvjjhpxpeaflj.space^
 ||fvk6k2jrdu.com^
@@ -104957,6 +104969,7 @@
 ||fyqvlsvraskhk.online^
 ||fyrdungbos.cfd^
 ||fyreball.com^
+||fyrkglgzbnwww.online^
 ||fyrnvaekstelse.com^
 ||fyrsbckgi-c.global.ssl.fastly.net^
 ||fyrtheupwyj.firebaseapp.com^
@@ -106275,6 +106288,7 @@
 ||gau.groobee.io^
 ||gaubong.us^
 ||gauchixai-pro.com^
+||gauchoforager.com^
 ||gaucpugpnifeh.site^
 ||gaudedislo.casa^
 ||gauderyreligio.click^
@@ -123248,6 +123262,7 @@
 ||hljpdsdiwxodt.site^
 ||hlkhxw.ashampoo.com^
 ||hlkxrm9u9n.data.adobedc.net^
+||hlkxszaebgugp.space^
 ||hll912-1484535448.cos.ap-hongkong.myqcloud.com^
 ||hlldhqbexrphm.site^
 ||hllzhsqburw.com^
@@ -137221,6 +137236,7 @@
 ||jrrxbicxeekny.online^
 ||jrs.freshrules.agency^
 ||jrsa.net^
+||jrtfuxmlkokjh.space^
 ||jrtixpxqtqafv.online^
 ||jrtuestoqzral.space^
 ||jrucbb.guestreservations.com^
@@ -143001,6 +143017,7 @@
 ||kzslzfuvnrmxz.online^
 ||kzsvo.sportrx.com^
 ||kzt2afc1rp52.com^
+||kztefglsejdvf.space^
 ||kzuaxvomf.in^
 ||kzuocxorfo.com^
 ||kzuqpscnidssd.website^
@@ -143299,6 +143316,7 @@
 ||l997.lmtonline.com^
 ||l9bdhcgihw.neihanw.com^
 ||l9bjkkhaycw6f8f4.soundcloud.com^
+||l9k5z1zvjthlwx.rest^
 ||l9kqpv4hpbn5l7hpqck9t3.cyou^
 ||l9moubljmc.com^
 ||l9qxrmda6.com^
@@ -158215,6 +158233,7 @@
 ||lshovs.matrizauto.pt^
 ||lshuaibin.cn^
 ||lsif5hwpjy.data.adobedc.net^
+||lsijoihaqpcfb.site^
 ||lsixuz.agrifournitures.fr^
 ||lsj2.5aer.com^
 ||lsjqg.pm360online.com^
@@ -170983,6 +171002,7 @@
 ||mediadirectory.net^
 ||mediadirectx.com^
 ||mediaedge-info.com^
+||mediaedisced.com^
 ||mediaf.media^
 ||mediafaze.com^
 ||mediaffiliation.com^
@@ -181195,6 +181215,7 @@
 ||mulitauptoretitters.cyou^
 ||mullaitamil.com^
 ||mulletscohere.com^
+||mulleyfalafelvenomly.cfd^
 ||mullvadvpn.wiki^
 ||multi-az-ulog.gifshow.com^
 ||multi-az-ulog.ksapisrv.com^
@@ -190227,6 +190248,7 @@
 ||ojixrv.recordrentacar.com^
 ||ojixvasjuzngy.site^
 ||ojj258.com^
+||ojketnkssanma.online^
 ||ojklhghuj.nordicoil.fi^
 ||ojkrmeocm.in^
 ||ojlsxt.pigment.co.kr^
@@ -198359,6 +198381,7 @@
 ||phnewfoundland.com^
 ||phnewjersey.com^
 ||phnkjk.joautok.hu^
+||phnoksehibgmq.site^
 ||pho.heo69.name^
 ||phobia.net^
 ||phobpyorgiokc.space^
@@ -204313,6 +204336,7 @@
 ||privrebinds.click^
 ||privy.com^
 ||privymktg.com^
+||privyshagrag.cfd^
 ||prix-russophonie.fr^
 ||prixmalinfr.com^
 ||priyafoods.com^
@@ -205539,6 +205563,7 @@
 ||psid.bio.auth.gr^
 ||psidbv.cms-constructeur.fr^
 ||psidrurally.qpon^
+||psiknzxzdbhiw.space^
 ||psilaurgi.net^
 ||psilemjexhttc.site^
 ||psilikaki.openapp.link^
@@ -230606,6 +230631,7 @@
 ||sgngp.customfitzgreekz.com^
 ||sgoan.casio.com^
 ||sgood.ru^
+||sgorfwkflsohh.site^
 ||sgotdkbdykwld.space^
 ||sgp-ads-heytapmobi-pubgw-819691514.ap-southeast-1.elb.amazonaws.com^
 ||sgp-ads-heytapmobile-pubgw-344151928.ap-southeast-1.elb.amazonaws.com^
@@ -237151,6 +237177,7 @@
 ||skeetads.com^
 ||skeeterdecd.cfd^
 ||skegness.net^
+||skelderboilersgassing.cfd^
 ||skellig-capithorn.cfd^
 ||skelligcapithorn-ca.com^
 ||skelmix.com^
@@ -292528,6 +292555,7 @@
 ||ttp9juy356nnq5.cfd^
 ||ttpbpjxcpdcep.website^
 ||ttpsdk.info^
+||ttqvocud.com^
 ||ttr.villaciniz.com.tr^
 ||ttr1udri3f.data.adobedc.net^
 ||ttr3p.com^
@@ -298853,6 +298881,7 @@
 ||uuqznrzpjlast.site^
 ||uuqzu.georgiemane.com^
 ||uurl.at^
+||uurrqndgeexqg.site^
 ||uurufnyiiriee.online^
 ||uurykr.pizzahut.com.mx^
 ||uurzdr.global-style.jp^
@@ -299238,6 +299267,7 @@
 ||uzwfct.botoshop.cz^
 ||uzwpszhfnnqz.com^
 ||uzxksecxqrchr.online^
+||uzxrohegdgwiz.website^
 ||uzyavlejgpwpy.website^
 ||uzyywphj4.com^
 ||uzyzsowhwgmmv.online^
@@ -305916,6 +305946,7 @@
 ||wddsva0.com^
 ||wde0a1qrm.com^
 ||wdeccslnjjvdc.online^
+||wdefvvkkjdzsc.online^
 ||wdemwdmwehswi.online^
 ||wdeportes.com.data.adobedc.net^
 ||wderyqubjueqc.online^
@@ -321090,6 +321121,7 @@
 ||zjjbtl.com^
 ||zjjfmf9m3q.com^
 ||zjjgtz.com^
+||zjjozgwnquena.website^
 ||zjjtul.nudient.co.uk^
 ||zjkbz.fiercehealth.com^
 ||zjkdy.com^

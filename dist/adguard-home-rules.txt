@@ -3,19 +3,19 @@
 ! Homepage: https://github.com/Sheep-Yang-Sheep/adguard-home-rules
 !
 ! ================= 更新时间 =================
-! 本合集更新时间（北京时间 UTC+8）: 2026-12-19 04:27
+! 本合集更新时间（北京时间 UTC+8）: 2026-12-19 08:40
 ! 说明: 以上时间仅在规则内容实际发生变化时刷新；无变化时不重写本文件。
 !
 ! ================= 规则统计 =================
-! 合并前规则数（各上游合计，含重复）: 610,576
-! 去重后规则数: 330,721
-!   其中屏蔽规则去重后: 329,838
+! 合并前规则数（各上游合计，含重复）: 610,648
+! 去重后规则数: 330,746
+!   其中屏蔽规则去重后: 329,863
 !   其中白名单例外去重后: 330
 !   其中通配/特殊规则去重后: 553
 ! 被父域规则覆盖而移除的冗余规则: 7,864
 !   其中子域规则: 7,795 · 通配规则: 69
-! 合并后规则数: 322,739
-!   其中屏蔽规则: 321,996
+! 合并后规则数: 322,764
+!   其中屏蔽规则: 322,021
 !   其中白名单例外: 259
 !   其中通配/特殊规则: 484
 ! 白名单例外去重后共 330 条，其中 147 条因与黑名单冲突被执行「黑名单优先」剔除
@@ -43,7 +43,7 @@
 ! 2. AdGuard HostlistsRegistry filter_29
 !    https://adguardteam.github.io/HostlistsRegistry/assets/filter_29.txt
 !    主页 https://github.com/AdguardTeam/HostlistsRegistry
-!    本次解析有效规则 228,823 条
+!    本次解析有效规则 228,895 条
 ! 3. QY Ads Rule
 !    https://raw.githubusercontent.com/rssvcn/qy-Ads-Rule/main/black.txt
 !    主页 https://github.com/rssvcn/qy-Ads-Rule
@@ -7164,6 +7164,7 @@
 ||8t421f.ru^
 ||8tesiftieq.data.adobedc.net^
 ||8tevgb2z2t2pf9.cyou^
+||8tfuvqyg24tinqu1eu5tib9fcenoh.cfd^
 ||8tjomzqlw.com^
 ||8ttuixrvpq1qcjbih.cyou^
 ||8tx9eg1oi7kojw.cyou^
@@ -23746,6 +23747,7 @@
 ||alxsite.com^
 ||alxyx.com^
 ||alyfdrzipjquz.online^
+||alyhmndxphhal.website^
 ||alypacqfieinz.website^
 ||alypinehubbly.cyou^
 ||alyres.mybasic.com.br^
@@ -41902,6 +41904,7 @@
 ||bandicoot.mohit.dev^
 ||bandicoot.sigerr.org^
 ||bandiedtitanyl.com^
+||banditsdiallel.rest^
 ||banditsschmitz.cyou^
 ||bandletscobs.qpon^
 ||bandoraclink.com^
@@ -49403,6 +49406,7 @@
 ||brevandolius.com^
 ||brevardmusic.com^
 ||brevaxis-v240.com^
+||brevierdelicti.com^
 ||brevio.pl^
 ||brevioneira-pt.net^
 ||brevissnod.com^
@@ -50749,6 +50753,7 @@
 ||buniqlflpcppw.site^
 ||bunkedfusels.com^
 ||bunkosmusterpuisny.cyou^
+||bunniacoshes.com^
 ||bunniesnymphly.com^
 ||bunningscapple.com^
 ||bunny-net.com^
@@ -92316,6 +92321,7 @@
 ||en.ultrex.ru^
 ||en.xachinaproject.fun^
 ||en2025.timetoshave.se^
+||en46lr1p73iw6l9g6fr.rest^
 ||enable.vertikal6.com^
 ||enablement.joethecpa.info^
 ||enablement.vmware.com^
@@ -93267,6 +93273,7 @@
 ||epnt.ebay.com^
 ||epnzpngg4glry616j55wn13cxo7cq.cfd^
 ||epoch-id.cdo.heytapmobi.com^
+||epochsmoricewatts.cfd^
 ||epoid.xyz^
 ||epoisejobs.epoise.com^
 ||epoisepreptest.epoise.com^
@@ -94041,6 +94048,7 @@
 ||essereessenza.it^
 ||essiawywovudm.space^
 ||essiemiggles.cfd^
+||essivesurges.cfd^
 ||essmnx.edreams.ch^
 ||essor-comptelis.net^
 ||essor-invexaro.fr^
@@ -104839,6 +104847,7 @@
 ||fxa.fuchsschmitt.com^
 ||fxab9iuprt.com^
 ||fxacyhost.com^
+||fxalcixuxzpbi.site^
 ||fxavdiifzfjbw.website^
 ||fxayenbztjzdg.website^
 ||fxbcpr.xyz^
@@ -109223,6 +109232,7 @@
 ||gloupa.com^
 ||gloutanacard.com^
 ||glovedmenaced.shop^
+||glovesfuran.com^
 ||glow-fleet.com^
 ||glow-garten.com^
 ||glow.heat-lab.nl^
@@ -119693,6 +119703,7 @@
 ||gym-base.de^
 ||gymelwilliplasmin.cfd^
 ||gymmrs1zdx.data.adobedc.net^
+||gymnurenoilage.com^
 ||gymsharkfrance.fr^
 ||gyoeklehxwiuu.space^
 ||gyoqnunyfy.com^
@@ -127743,6 +127754,7 @@
 ||iirpzp.novasol.com^
 ||iisffduwhphnw.online^
 ||iisipjvxdughv.site^
+||iislpjvztjpws.website^
 ||iiu7nbpt0d.data.adobedc.net^
 ||iiudqzonbgwtd.site^
 ||iiutq.xyz^
@@ -135508,6 +135520,7 @@
 ||jeunesseglobal.com^
 ||jeuobsqn.com^
 ||jeupicard.fr^
+||jeusousnsdsno.space^
 ||jeutkytrjcfcg.space^
 ||jeux-jetx-fr.fr^
 ||jeux-paris2024.fr^
@@ -137163,6 +137176,7 @@
 ||jquery-js.com^
 ||jquery.envi-met.com.cn^
 ||jqueryoi.com^
+||jqufjojdbxshx.online^
 ||jquliu.tiamokorea.com^
 ||jqvhnbxtwze.com^
 ||jqvnawwwzw.data.adobedc.net^
@@ -157175,6 +157189,7 @@
 ||lokngd.com^
 ||loktrk.com^
 ||lokuai.com^
+||lokvqdtivujpe.site^
 ||lol.businesstour.net^
 ||lol.pnhfc.com^
 ||lol.to^
@@ -186739,6 +186754,7 @@
 ||norgefotball.com^
 ||norges-ai-investas.shop^
 ||norgeshoes.com^
+||noriceplage.rest^
 ||norimoncremes.com^
 ||norisbank.de.data.adobedc.net^
 ||noritobaldy.qpon^
@@ -193774,6 +193790,7 @@
 ||outstream.cdn.vidyome.com^
 ||outsulkeila.cyou^
 ||outtasked.cfd^
+||outtaskhypoxis.cyou^
 ||outtechnicalspiteful.com^
 ||outtogetme.com^
 ||outube.com^
@@ -201518,6 +201535,7 @@
 ||pli4.com^
 ||pliantdecimus.cyou^
 ||pliblcc.com^
+||plicalsmeekedgrisset.cfd^
 ||pliing.com^
 ||pliki.audiostereo.pl^
 ||plikownik2015.wordpress.com^
@@ -205857,6 +205875,7 @@
 ||ptwmjmp.com^
 ||ptwmstcnt.com^
 ||ptwrdz.live^
+||ptxavpuavrqfi.online^
 ||ptxcfn.icu^
 ||ptxlsfbohypue.site^
 ||ptyceotacvpon.site^
@@ -208242,6 +208261,7 @@
 ||qjcpcy.imkosmetik.com^
 ||qjddfa.spartoo.sk^
 ||qjdmfv.natchezss.com^
+||qjdvzctoxrlbd.website^
 ||qjekt0c.xyz^
 ||qjfcdn1220.0101122.com^
 ||qjfjhuwtczhjk.space^
@@ -214842,6 +214862,7 @@
 ||rivcash.com^
 ||riveledstyrol.com^
 ||rivelizio.com^
+||rivellunpower.cyou^
 ||rivencairos-uk.com^
 ||rivencairos.com^
 ||river-pine-cdn-57.workers.dev^
@@ -236057,6 +236078,7 @@
 ||sht.sparkhormonetherapy.com^
 ||shtaketniki.ru^
 ||shtatuo.cn^
+||shtebhxutexmn.space^
 ||shticksmares.cyou^
 ||shticksmazut.com^
 ||shticksnorse.cfd^
@@ -276970,6 +276992,7 @@
 ||taskanalytics.com^
 ||taskapi.net^
 ||taskdelight.com^
+||taskedbewigs.cyou^
 ||tasksimplify.com^
 ||tasktrivialaggregated.com^
 ||taslg.modernofficefurniture.com^
@@ -279032,6 +279055,7 @@
 ||terra8nb.com^
 ||terraborbit.top^
 ||terraceinterfering.com^
+||terracereads.com^
 ||terraclicks.com^
 ||terrakulturegallery.com^
 ||terranova-polska.pl^
@@ -322565,6 +322589,7 @@
 ||zxgokjzrugpms.online^
 ||zxgzgkqiqaqck.online^
 ||zxh.bzshzx.com^
+||zxhhijvqkzlin.website^
 ||zxhled.cfd^
 ||zxiedh.roseskinco.com^
 ||zxjnlsqprjjqo.space^

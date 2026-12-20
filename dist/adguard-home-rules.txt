@@ -3,19 +3,19 @@
 ! Homepage: https://github.com/Sheep-Yang-Sheep/adguard-home-rules
 !
 ! ================= 更新时间 =================
-! 本合集更新时间（北京时间 UTC+8）: 2026-12-21 03:56
+! 本合集更新时间（北京时间 UTC+8）: 2026-12-21 07:22
 ! 说明: 以上时间仅在规则内容实际发生变化时刷新；无变化时不重写本文件。
 !
 ! ================= 规则统计 =================
-! 合并前规则数（各上游合计，含重复）: 613,785
-! 去重后规则数: 332,782
-!   其中屏蔽规则去重后: 331,899
+! 合并前规则数（各上游合计，含重复）: 613,851
+! 去重后规则数: 332,796
+!   其中屏蔽规则去重后: 331,913
 !   其中白名单例外去重后: 330
 !   其中通配/特殊规则去重后: 553
-! 被父域规则覆盖而移除的冗余规则: 7,932
-!   其中子域规则: 7,863 · 通配规则: 69
-! 合并后规则数: 324,732
-!   其中屏蔽规则: 323,989
+! 被父域规则覆盖而移除的冗余规则: 7,931
+!   其中子域规则: 7,862 · 通配规则: 69
+! 合并后规则数: 324,747
+!   其中屏蔽规则: 324,004
 !   其中白名单例外: 259
 !   其中通配/特殊规则: 484
 ! 白名单例外去重后共 330 条，其中 147 条因与黑名单冲突被执行「黑名单优先」剔除
@@ -43,7 +43,7 @@
 ! 2. AdGuard HostlistsRegistry filter_29
 !    https://adguardteam.github.io/HostlistsRegistry/assets/filter_29.txt
 !    主页 https://github.com/AdguardTeam/HostlistsRegistry
-!    本次解析有效规则 229,485 条
+!    本次解析有效规则 229,551 条
 ! 3. QY Ads Rule
 !    https://raw.githubusercontent.com/rssvcn/qy-Ads-Rule/main/black.txt
 !    主页 https://github.com/rssvcn/qy-Ads-Rule
@@ -45744,6 +45744,7 @@
 ||bhxemw.charleskeith.com^
 ||bhxhtunguyen.vn^
 ||bhyuu.com^
+||bhzkmpnyyooos.website^
 ||bhzlnqdgqg.com^
 ||bhzpqpxidbsho.site^
 ||bhzsid.deghishop.it^
@@ -46069,6 +46070,7 @@
 ||bignutty.xyz^
 ||bigosearch.com^
 ||bigotcomet.com^
+||bigpawdesigns.com^
 ||bigpenisguide.com^
 ||bigpicframing.com^
 ||bigpicture.io^
@@ -52123,6 +52125,7 @@
 ||bzux-protect.pro^
 ||bzvrue.listminut.be^
 ||bzvxbpkdhrzxw.online^
+||bzwaznckkouqx.site^
 ||bzwkde.tswcos.com^
 ||bzwo2lmwioxa.com^
 ||bzwqkfuamelpb.online^
@@ -63299,6 +63302,7 @@
 ||comesio-matomo.eurodata.de^
 ||comet.yahoo.com^
 ||cometaster.com^
+||cometbamboo.com^
 ||cometlytrack.com^
 ||cometquote.com^
 ||cometslourdy.cfd^
@@ -67023,6 +67027,7 @@
 ||cpv.czpush.com^
 ||cpv.popxml.com^
 ||cpv6.com^
+||cpveemvmyuhwf.site^
 ||cpvlyqkpyfsns.store^
 ||cpvnv.localsonlyli.com^
 ||cpvsm.evvy.com^
@@ -84471,6 +84476,7 @@
 ||dobieduddletoxemic.cyou^
 ||dobitex-ai.click^
 ||dobitura.org^
+||doblqsnahfzsr.space^
 ||dobra-bramka-sms.pl^
 ||dobrapolozna.pl^
 ||dobre-programy.pl^
@@ -91679,6 +91685,7 @@
 ||elegantcone.com^
 ||elegantimpose.com^
 ||elegiseaftaba.com^
+||elegisewilburmushing.cyou^
 ||elegistkyaungsobful.cyou^
 ||elegittabule.cyou^
 ||elegrina.com^
@@ -108650,6 +108657,7 @@
 ||gfueyf.firmanazazitky.cz^
 ||gfuqwplijbefe.site^
 ||gfv4.destinia.co.za^
+||gfvdmiqufwwxo.site^
 ||gfvildtxwbgzi.online^
 ||gfvip09at.com^
 ||gfvk.cn^
@@ -149429,6 +149437,7 @@
 ||lmpadebis.gala-series.com^
 ||lmpvjicjvvfuyhefmggs.com^
 ||lmpygevzkenzr.online^
+||lmpziaevtdhhr.site^
 ||lmqduqzuqzjbs.space^
 ||lmrebuyskosjy.online^
 ||lmrwupcucuprv.site^
@@ -189408,6 +189417,7 @@
 ||nxrpsbth.vrijeacademie.nl^
 ||nxrvwzzojfnkp.website^
 ||nxrxt.com^
+||nxskagnkczx.com^
 ||nxszybhvuiblq.online^
 ||nxt-psh.com^
 ||nxt.proximus.be^
@@ -196874,6 +196884,7 @@
 ||parrot.kijimea.it^
 ||parrot.lovably.com^
 ||parrotbriber.cfd^
+||parrotclover.com^
 ||parrotflame.com^
 ||parrotforest.biz^
 ||parrotforest.info^
@@ -202968,6 +202979,7 @@
 ||plw6buurmlxhrlkm6wy3uk7cia0mprkq.lambda-url.ap-south-1.on.aws^
 ||plwan.com^
 ||plwfwc.teknozone.it^
+||plwifvmjvgdtv.website^
 ||plwnxe.pascalcoste-shopping.com^
 ||plx.eispop.com^
 ||plx.gameblog.fr^
@@ -246961,6 +246973,7 @@
 ||spatulekarmic.cyou^
 ||spatzleecotype.com^
 ||spawapp.addingwell.com^
+||spaxjsvrlfvxb.site^
 ||spayardursid.com^
 ||spaysferned.rest^
 ||spbdkiohsfaov.online^
@@ -309807,6 +309820,7 @@
 ||wggi9udp04.data.adobedc.net^
 ||wggiud.giordanovini.it^
 ||wggmcqucgyggh.site^
+||wggssfdkolu.com^
 ||wghjq.cn^
 ||wghkllhhoraeb.space^
 ||wghkr.icelinkwatch.com^
@@ -323762,6 +323776,7 @@
 ||zosdscrdnltbz.space^
 ||zosemien.sk^
 ||zoseozbsytshe.space^
+||zosglszyxyylw.space^
 ||zosjbblvuo.data.adobedc.net^
 ||zosmnf9b3x.data.adobedc.net^
 ||zosteralatency.com^

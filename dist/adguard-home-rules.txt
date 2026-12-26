@@ -3,19 +3,19 @@
 ! Homepage: https://github.com/Sheep-Yang-Sheep/adguard-home-rules
 !
 ! ================= 更新时间 =================
-! 本合集更新时间（北京时间 UTC+8）: 2026-12-27 04:03
+! 本合集更新时间（北京时间 UTC+8）: 2026-12-27 07:35
 ! 说明: 以上时间仅在规则内容实际发生变化时刷新；无变化时不重写本文件。
 !
 ! ================= 规则统计 =================
-! 合并前规则数（各上游合计，含重复）: 617,981
-! 去重后规则数: 334,924
-!   其中屏蔽规则去重后: 334,041
+! 合并前规则数（各上游合计，含重复）: 618,123
+! 去重后规则数: 334,941
+!   其中屏蔽规则去重后: 334,058
 !   其中白名单例外去重后: 330
 !   其中通配/特殊规则去重后: 553
-! 被父域规则覆盖而移除的冗余规则: 8,019
-!   其中子域规则: 7,950 · 通配规则: 69
-! 合并后规则数: 326,787
-!   其中屏蔽规则: 326,044
+! 被父域规则覆盖而移除的冗余规则: 8,018
+!   其中子域规则: 7,949 · 通配规则: 69
+! 合并后规则数: 326,805
+!   其中屏蔽规则: 326,062
 !   其中白名单例外: 259
 !   其中通配/特殊规则: 484
 ! 白名单例外去重后共 330 条，其中 147 条因与黑名单冲突被执行「黑名单优先」剔除
@@ -43,7 +43,7 @@
 ! 2. AdGuard HostlistsRegistry filter_29
 !    https://adguardteam.github.io/HostlistsRegistry/assets/filter_29.txt
 !    主页 https://github.com/AdguardTeam/HostlistsRegistry
-!    本次解析有效规则 230,820 条
+!    本次解析有效规则 230,962 条
 ! 3. QY Ads Rule
 !    https://raw.githubusercontent.com/rssvcn/qy-Ads-Rule/main/black.txt
 !    主页 https://github.com/rssvcn/qy-Ads-Rule
@@ -14646,6 +14646,7 @@
 ||aditude.prebid-server.com^
 ||adivery.com^
 ||adivery.ir^
+||adiwstxtxgvci.space^
 ||adixkr.culturekings.com.au^
 ||adiy42o0w.com^
 ||adizio.com^
@@ -21555,6 +21556,7 @@
 ||ahjucs.loberon.de^
 ||ahkapsalz.com^
 ||ahkkaqduccac.de^
+||ahkkcjymzerki.online^
 ||ahksqc.com.cn^
 ||ahlcujguphr.com^
 ||ahlibola.com^
@@ -42259,6 +42261,7 @@
 ||balancebreath.com^
 ||balanced-red-emhnkdfj-dp7g2kvqxx8n.edgeone.dev^
 ||balanceddesert.com^
+||balancedgalaxy.com^
 ||balancedpasta.info^
 ||balancedsuppercreed.com^
 ||balancedtrail.pro^
@@ -49917,6 +49920,7 @@
 ||bravesentry.com^
 ||braveswapmontary.com^
 ||bravetitrelureai.digital^
+||bravezebra.pro^
 ||bravia-cfgdst-ore-pro.bda.ndmdhs.com^
 ||bravica.me^
 ||bravica.pro^
@@ -60007,6 +60011,7 @@
 ||cleverbasin.com^
 ||cleverdonut.biz^
 ||cleverdonut.pro^
+||cleverflame.pro^
 ||cleverfundmatrix.com^
 ||cleverhands.com^
 ||cleverlydiscounted.com^
@@ -96118,6 +96123,7 @@
 ||evbb.xyz^
 ||evbeacon.networksolutions.com^
 ||evbk.gamooga.com^
+||evcicfdxqjncw.online^
 ||evctul.mountfords.com.au^
 ||evcvjikcfwqesx.com^
 ||evdni.littlesleepies.com^
@@ -105784,6 +105790,7 @@
 ||funtopliste.de^
 ||funtoyplanet.com^
 ||funukghkefdfm.space^
+||funwithamber.com^
 ||funwithvegas.com^
 ||funxkfkwuzzrx.site^
 ||funyme.com^
@@ -136627,6 +136634,7 @@
 ||jbtul.com^
 ||jbtzenvvhqaaf.website^
 ||jbuegeejecfca.website^
+||jbunaoloyhrex.space^
 ||jbvfuzvjvte75x.rest^
 ||jbvmix.link^
 ||jbvmn.whitehouseblackmarket.com^
@@ -138391,6 +138399,7 @@
 ||jollyjacket.pro^
 ||jollykeg.com^
 ||jollylol.com^
+||jollymarble.com^
 ||jollyoutdoorjogger.com^
 ||jollypine.biz^
 ||jollyspring.com^
@@ -142411,6 +142420,7 @@
 ||kizfmwvvmgrc.com^
 ||kizftacblijra.space^
 ||kizirucufira.digital^
+||kizqiahiprily.website^
 ||kizunacore.net^
 ||kizunatoai.net^
 ||kj1p.com^
@@ -149121,6 +149131,7 @@
 ||linkpeek.com^
 ||linkperisi.com^
 ||linkpicture.com^
+||linkpremiere.com^
 ||linkprice.com^
 ||linkprod.sprive.com^
 ||linkpulse.com^
@@ -150228,6 +150239,7 @@
 ||llxemmopmuitk.space^
 ||llxhgmptlnuxe.space^
 ||llxjrt.icu^
+||llxohhxtlxryg.website^
 ||llxuggnaaghgg.space^
 ||llyjwpmbhzuwe.website^
 ||lm-publicities.nyc3.digitaloceanspaces.com^
@@ -159063,6 +159075,7 @@
 ||lom55uecelqkz9efpyfomy.4cjrvtnll9lvkz6i.cyou^
 ||lomadee.com^
 ||lomark.cn^
+||lomatapargeswarstle.cyou^
 ||lomejordesalamanca.es^
 ||lomftcighpn.com^
 ||lominglaes.com^
@@ -208941,6 +208954,7 @@
 ||pumavobis.cyou^
 ||pumhpxdttyblz.site^
 ||pumicerernst.qpon^
+||pumjtpaqmxzpz.space^
 ||pumlmb.netcologne.de^
 ||pump8walk.com^
 ||pumpbead.com^
@@ -223014,6 +223028,7 @@
 ||sajma.sokolovelaw.com^
 ||sajour.fr^
 ||sajousmerels.com^
+||sajrxymu.click^
 ||sakeretinanercocus.cyou^
 ||sakib.shifacareoil.com^
 ||sakiganched.click^
@@ -304965,6 +304980,7 @@
 ||vgvewfkiuxve.com^
 ||vgvlomnrcekke.website^
 ||vgwort.de^
+||vgxalulhqqyjp.site^
 ||vgxjxrbvldgfw.online^
 ||vgy56qwppl23h4j2zg1hqxv4.cfd^
 ||vgyhuji.w3spaces.com^
@@ -309635,6 +309651,7 @@
 ||wcdtabfmavryc.space^
 ||wcdws.allbirds.co.uk^
 ||wcdy.proseek.io^
+||wcdyyketfqsti.online^
 ||wcdzw.com^
 ||wcedifmyfokol.online^
 ||wcehko.juankh.com^
@@ -321292,6 +321309,7 @@
 ||yesuphost.com^
 ||yeswevibe.com^
 ||yeszrgtanxjup.website^
+||yetairride.com^
 ||yetanotherconfiglib.com^
 ||yetansd.com^
 ||yetcdn.com^

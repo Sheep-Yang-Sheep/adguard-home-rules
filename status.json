@@ -1,16 +1,16 @@
 {
-  "updatedAtBeijing": "2026-12-26 13:39",
-  "runAtBeijing": "2026-12-26 18:18",
-  "updatedAtUtc": "2026-12-26T05:39:26.809Z",
-  "runAtUtc": "2026-12-26T10:18:19.562Z",
+  "updatedAtBeijing": "2026-12-26 22:50",
+  "runAtBeijing": "2026-12-26 22:50",
+  "updatedAtUtc": "2026-12-26T14:50:34.578Z",
+  "runAtUtc": "2026-12-26T14:50:34.578Z",
   "upstreams": 5,
-  "before": 617749,
-  "after": 326514,
-  "subsumeRemoved": 7930,
-  "rawCovered": 68,
-  "block": 325770,
+  "before": 617883,
+  "after": 326690,
+  "subsumeRemoved": 7951,
+  "rawCovered": 69,
+  "block": 325947,
   "allow": 259,
-  "raw": 485,
+  "raw": 484,
   "allowDropped": 147,
   "allowDroppedByReason": {
     "same-domain": 47,
@@ -49,9 +49,9 @@
   "failedSources": [],
   "sources": {
     "qy": 566,
-    "217heidai": 283994,
+    "217heidai": 283992,
     "antiad": 99297,
     "adgk": 3208,
-    "adguard-dns": 230684
+    "adguard-dns": 230820
   }
 }

@@ -3,19 +3,19 @@
 ! Homepage: https://github.com/Sheep-Yang-Sheep/adguard-home-rules
 !
 ! ================= 更新时间 =================
-! 本合集更新时间（北京时间 UTC+8）: 2026-12-28 04:33
+! 本合集更新时间（北京时间 UTC+8）: 2026-12-28 10:56
 ! 说明: 以上时间仅在规则内容实际发生变化时刷新；无变化时不重写本文件。
 !
 ! ================= 规则统计 =================
-! 合并前规则数（各上游合计，含重复）: 614,393
-! 去重后规则数: 331,097
-!   其中屏蔽规则去重后: 330,214
+! 合并前规则数（各上游合计，含重复）: 614,545
+! 去重后规则数: 331,116
+!   其中屏蔽规则去重后: 330,233
 !   其中白名单例外去重后: 330
 !   其中通配/特殊规则去重后: 553
 ! 被父域规则覆盖而移除的冗余规则: 8,026
 !   其中子域规则: 7,957 · 通配规则: 69
-! 合并后规则数: 322,952
-!   其中屏蔽规则: 322,210
+! 合并后规则数: 322,971
+!   其中屏蔽规则: 322,229
 !   其中白名单例外: 258
 !   其中通配/特殊规则: 484
 ! 白名单例外去重后共 330 条，其中 148 条因与黑名单冲突被执行「黑名单优先」剔除
@@ -43,7 +43,7 @@
 ! 2. AdGuard HostlistsRegistry filter_29
 !    https://adguardteam.github.io/HostlistsRegistry/assets/filter_29.txt
 !    主页 https://github.com/AdguardTeam/HostlistsRegistry
-!    本次解析有效规则 231,222 条
+!    本次解析有效规则 231,374 条
 ! 3. QY Ads Rule
 !    https://raw.githubusercontent.com/rssvcn/qy-Ads-Rule/main/black.txt
 !    主页 https://github.com/rssvcn/qy-Ads-Rule
@@ -15260,6 +15260,7 @@
 ||adorablecheese.org^
 ||adorablefilter.com^
 ||adorableflag.com^
+||adorablemitten.pro^
 ||adorableoil.pro^
 ||adorableold.com^
 ||adorableorchid.com^
@@ -22261,6 +22262,7 @@
 ||akmemeats.com^
 ||akmh074.vip^
 ||akmh080.vip^
+||akmudarsunlandtramp.cyou^
 ||akmwjtoqyzvtz.site^
 ||akmxts.com^
 ||aknadnauhsmgu.space^
@@ -46886,6 +46888,7 @@
 ||blnfsdkskzqfh.site^
 ||blno.bodylab.no^
 ||blnog.bautafirm.com^
+||bloatbalkish.cfd^
 ||bloatingexpectantretinal.com^
 ||blobar.org^
 ||blobcollector.events.data.trafficmanager.net^
@@ -66199,6 +66202,7 @@
 ||cqxdbewoghxra.space^
 ||cqxfhwmednxod.online^
 ||cqxguojz.junget.com^
+||cqxkhjarrreuj.website^
 ||cqygmb.com^
 ||cqyhd.com^
 ||cqyifcjecyqhu.website^
@@ -103337,6 +103341,7 @@
 ||fsxmidyo.com^
 ||fsxpdfugtwrzde.com^
 ||fsxqfjkg.com^
+||fsyawzdoyqsdn.site^
 ||fsybpq.leskidunordausud.fr^
 ||fsylj.hellava.co^
 ||fsyylmqvvwchi.website^
@@ -119998,6 +120003,7 @@
 ||hastenedassessmentbaking.com^
 ||hastenfandoms.rest^
 ||hasteninto.com^
+||hastesunrainy.rest^
 ||hastilezeros.com^
 ||hastrk1.com^
 ||hastrk2.com^
@@ -122475,6 +122481,7 @@
 ||hlfdmicon.com^
 ||hlfnfuayvjalj.website^
 ||hlft.holifya.com^
+||hlfvjmzandgyo.online^
 ||hlfzxeuezujhf.space^
 ||hlgdxdfwnqqug.online^
 ||hlggpgruglizv.website^
@@ -147272,6 +147279,7 @@
 ||ljwaerigtjrxe.store^
 ||ljxpbshzqmnxd.site^
 ||ljxsmbbklv.data.adobedc.net^
+||ljybndmqxfmzd.online^
 ||ljyhzllzoymxq.space^
 ||ljyipz.nugnes1920.com^
 ||ljyzic8cr.com^
@@ -159817,6 +159825,7 @@
 ||m1crosoft.com^
 ||m1d.ru^
 ||m1e.net^
+||m1gbzlfpn4447ti4.rest^
 ||m1ll1c4n0.com^
 ||m1mgv3rpwd.data.adobedc.net^
 ||m1tm.insideevs.it^
@@ -168967,6 +168976,7 @@
 ||mc.yango.com^
 ||mc0pagg4ao.com^
 ||mc2it.shop^
+||mc2m3zygg19riy.cfd^
 ||mc2o133jkwu19fv9.net.fidor.de^
 ||mc44.fr^
 ||mc7clurd09pla4nrtat7ion.com^
@@ -185510,6 +185520,7 @@
 ||nnfjh.nuzzle60.com^
 ||nnfsgifrvykng.website^
 ||nnfyxd.xyz^
+||nnfzcswbezosz.online^
 ||nngbfvlqkyunr.space^
 ||nngcumovmjsme.online^
 ||nngdtjuftbkzb.website^
@@ -192022,6 +192033,7 @@
 ||orderana9927.spankbang.com^
 ||orderdata.tryorder.com^
 ||orderjumper.com^
+||orderlytwal.cfd^
 ||orderrxstore.com^
 ||ordersildenafil.com^
 ||ordexiagpt-pro.com^
@@ -194674,6 +194686,7 @@
 ||pamhyloafclame.cfd^
 ||pamini.fr^
 ||pamjatnik.com.ua^
+||pamkzcgyqvitl.space^
 ||pamphiltre.com^
 ||pampopholf.com^
 ||pampreklamath.com^
@@ -196402,6 +196415,7 @@
 ||pcsx5.org^
 ||pctip.co.kr^
 ||pctlwm.com^
+||pctrally.click^
 ||pctsrv.com^
 ||pctv.xyz^
 ||pctzdv.icu^
@@ -198616,6 +198630,7 @@
 ||pirsch.io^
 ||pirubcfy.xyz^
 ||pirxzl.xyz^
+||pisachihelco.cyou^
 ||pisangcen.cfd^
 ||pisano-api.vakifbank.com.tr^
 ||pisano-web.vakifbank.com.tr^
@@ -272690,6 +272705,7 @@
 ||sxq9xn7t3.com^
 ||sxqdun.neogence.com.tw^
 ||sxqhzzojiirxq.space^
+||sxqkkzxmkqf.com^
 ||sxrzczawwbv.com^
 ||sxs.7dmc.ae^
 ||sxsftevgkwlam.site^
@@ -317941,6 +317957,7 @@
 ||yiwwadk2db.data.adobedc.net^
 ||yixiginxurayk.website^
 ||yixiu.us^
+||yixndirjntcsy.site^
 ||yixvbp.merkal.com^
 ||yiy05u9hu5o2.app.tapmyback.com^
 ||yiyang-solar.com^
@@ -321086,6 +321103,7 @@
 ||zhwdqs.currentbody.de^
 ||zhwnlapi.etouch.cn^
 ||zhwsixguoj.com^
+||zhxnprrvebwdv.site^
 ||zhy333.com^
 ||zhybxqgrzvmby.website^
 ||zhycipwhhy.biz^
@@ -321145,6 +321163,7 @@
 ||zigaretten-steuerfrei-bestellen.com^
 ||ziggingantlid.com^
 ||zigi.app^
+||zigkkgikavmpwe.com^
 ||zigpdx.ltbjeans.com^
 ||zigzag-hurt.com^
 ||zigzag.vn^

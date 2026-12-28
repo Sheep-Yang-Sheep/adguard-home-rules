@@ -41,23 +41,23 @@ https://ghfast.top/https://raw.githubusercontent.com/Sheep-Yang-Sheep/adguard-ho
 
 ## 二、当前状态
 
-- **本合集更新时间（北京时间）**：`2026-12-28 13:59` 周一
-- **上次自动任务运行时间（北京时间）**：`2026-12-28 19:52`
+- **本合集更新时间（北京时间）**：`2026-12-29 02:53` 周二
+- **上次自动任务运行时间（北京时间）**：`2026-12-29 02:53`
 
 | 指标 | 数值 |
 | --- | --- |
-| 合并前规则数（各上游合计，含重复） | 616,472 |
-| 去重后规则数 | 332,096 |
-| 被父域规则覆盖而移除的冗余规则 | 8,018 |
-| **合并后规则数** | **323,959** |
-| └ 屏蔽规则 | 323,216 |
+| 合并前规则数（各上游合计，含重复） | 619,607 |
+| 去重后规则数 | 334,157 |
+| 被父域规则覆盖而移除的冗余规则 | 8,107 |
+| **合并后规则数** | **325,931** |
+| └ 屏蔽规则 | 325,189 |
 | └ 白名单例外 `@@` | 258 |
-| └ 通配 / 特殊规则 | 485 |
+| └ 通配 / 特殊规则 | 484 |
 | 白名单因与黑名单冲突而失效（已剔除） | 148 |
 | └ 同域既屏蔽又放行 | 47 |
 | └ 白名单位于被屏蔽父域之下 | 94 |
 | └ 白名单解开了黑名单里的子域 | 7 |
-| 因剔除白名单而恢复生效的屏蔽规则 | 15 |
+| 因剔除白名单而恢复生效的屏蔽规则 | 14 |
 | **强制白名单条目（`allowlist.txt`）** | **77** |
 | └ 其中命中上游屏蔽、已移除对应屏蔽规则 | 46（移除 50 条） |
 | **强制黑名单条目（`denylist.txt`）** | **11** |
@@ -78,9 +78,9 @@ https://ghfast.top/https://raw.githubusercontent.com/Sheep-Yang-Sheep/adguard-ho
 | # | 源 | 订阅地址 | 本次有效规则 |
 | --- | --- | --- | --- |
 | 1 | ADgk 手机去广告规则 | https://cdn.jsdelivr.net/gh/banbendalao/ADgk@latest/ADgk.txt | 3,208 |
-| 2 | AdGuard HostlistsRegistry filter_29 | https://adguardteam.github.io/HostlistsRegistry/assets/filter_29.txt | 232,152 |
+| 2 | AdGuard HostlistsRegistry filter_29 | https://adguardteam.github.io/HostlistsRegistry/assets/filter_29.txt | 233,736 |
 | 3 | QY Ads Rule | https://raw.githubusercontent.com/rssvcn/qy-Ads-Rule/main/black.txt | 566 |
-| 4 | 217heidai 广告过滤合并规则 | https://github.com/217heidai/adblockfilters/releases/download/rule/adblockdns.txt | 281,249 |
+| 4 | 217heidai 广告过滤合并规则 | https://github.com/217heidai/adblockfilters/releases/download/rule/adblockdns.txt | 282,800 |
 | 5 | anti-AD | https://anti-ad.net/easylist.txt | 99,297 |
 
 各源版权归原作者所有，请遵守各自的使用条款。

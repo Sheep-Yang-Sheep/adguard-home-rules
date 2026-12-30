@@ -1,21 +1,21 @@
 {
-  "updatedAtBeijing": "2026-12-30 13:59",
-  "runAtBeijing": "2026-12-30 16:01",
-  "updatedAtUtc": "2026-12-30T05:59:40.312Z",
-  "runAtUtc": "2026-12-30T08:01:26.573Z",
+  "updatedAtBeijing": "2026-12-31 00:16",
+  "runAtBeijing": "2026-12-31 00:16",
+  "updatedAtUtc": "2026-12-30T16:16:16.894Z",
+  "runAtUtc": "2026-12-30T16:16:16.894Z",
   "upstreams": 5,
-  "before": 622204,
-  "after": 326175,
-  "subsumeRemoved": 8053,
-  "rawCovered": 69,
-  "block": 325433,
+  "before": 619632,
+  "after": 326088,
+  "subsumeRemoved": 8017,
+  "rawCovered": 68,
+  "block": 325345,
   "allow": 258,
-  "raw": 484,
-  "allowDropped": 148,
+  "raw": 485,
+  "allowDropped": 143,
   "allowDroppedByReason": {
-    "same-domain": 47,
-    "under-block": 94,
-    "shadows-block": 7
+    "same-domain": 46,
+    "under-block": 91,
+    "shadows-block": 6
   },
   "shadowRestored": 14,
   "forcedAllow": 77,
@@ -31,7 +31,7 @@
   "deadRules": 0,
   "badfilterKept": 0,
   "sharedSuffixKept": 5,
-  "skippedTotal": 6039,
+  "skippedTotal": 6037,
   "skipped": {
     "comment": 71,
     "regex": 415,
@@ -41,7 +41,7 @@
     "unsupported-modifier": 108,
     "no-anchor": 100,
     "regex-modifier": 3,
-    "invalid-domain": 95,
+    "invalid-domain": 93,
     "app-scoped": 18,
     "regex-allow": 12,
     "url-anchor": 7
@@ -49,9 +49,9 @@
   "failedSources": [],
   "sources": {
     "qy": 566,
-    "217heidai": 283579,
+    "217heidai": 280854,
     "antiad": 101097,
     "adgk": 3208,
-    "adguard-dns": 233754
+    "adguard-dns": 233907
   }
 }

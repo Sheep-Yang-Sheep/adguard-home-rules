@@ -41,21 +41,21 @@ https://ghfast.top/https://raw.githubusercontent.com/Sheep-Yang-Sheep/adguard-ho
 
 ## 二、当前状态
 
-- **本合集更新时间（北京时间）**：`2026-12-31 14:00` 周四
-- **上次自动任务运行时间（北京时间）**：`2026-12-31 21:15`
+- **本合集更新时间（北京时间）**：`2027-01-01 00:17` 周五
+- **上次自动任务运行时间（北京时间）**：`2027-01-01 00:17`
 
 | 指标 | 数值 |
 | --- | --- |
-| 合并前规则数（各上游合计，含重复） | 563,405 |
-| 去重后规则数 | 278,053 |
-| 被父域规则覆盖而移除的冗余规则 | 6,851 |
-| **合并后规则数** | **271,102** |
-| └ 屏蔽规则 | 270,349 |
-| └ 白名单例外 `@@` | 264 |
+| 合并前规则数（各上游合计，含重复） | 556,082 |
+| 去重后规则数 | 277,717 |
+| 被父域规则覆盖而移除的冗余规则 | 6,812 |
+| **合并后规则数** | **270,813** |
+| └ 屏蔽规则 | 270,069 |
+| └ 白名单例外 `@@` | 255 |
 | └ 通配 / 特殊规则 | 489 |
-| 白名单因与黑名单冲突而失效（已剔除） | 137 |
-| └ 同域既屏蔽又放行 | 41 |
-| └ 白名单位于被屏蔽父域之下 | 90 |
+| 白名单因与黑名单冲突而失效（已剔除） | 129 |
+| └ 同域既屏蔽又放行 | 40 |
+| └ 白名单位于被屏蔽父域之下 | 83 |
 | └ 白名单解开了黑名单里的子域 | 6 |
 | 因剔除白名单而恢复生效的屏蔽规则 | 13 |
 | **强制白名单条目（`allowlist.txt`）** | **77** |
@@ -78,9 +78,9 @@ https://ghfast.top/https://raw.githubusercontent.com/Sheep-Yang-Sheep/adguard-ho
 | # | 源 | 订阅地址 | 本次有效规则 |
 | --- | --- | --- | --- |
 | 1 | ADgk 手机去广告规则 | https://cdn.jsdelivr.net/gh/banbendalao/ADgk@latest/ADgk.txt | 3,208 |
-| 2 | AdGuard HostlistsRegistry filter_29 | https://adguardteam.github.io/HostlistsRegistry/assets/filter_29.txt | 234,162 |
+| 2 | AdGuard HostlistsRegistry filter_29 | https://adguardteam.github.io/HostlistsRegistry/assets/filter_29.txt | 234,314 |
 | 3 | QY Ads Rule | https://raw.githubusercontent.com/rssvcn/qy-Ads-Rule/main/black.txt | 566 |
-| 4 | 217heidai 广告过滤合并规则 | https://github.com/217heidai/adblockfilters/releases/download/rule/adblockdns.txt | 224,372 |
+| 4 | 217heidai 广告过滤合并规则 | https://github.com/217heidai/adblockfilters/releases/download/rule/adblockdns.txt | 216,897 |
 | 5 | anti-AD | https://anti-ad.net/easylist.txt | 101,097 |
 
 各源版权归原作者所有，请遵守各自的使用条款。
@@ -135,7 +135,7 @@ https://ghfast.top/https://raw.githubusercontent.com/Sheep-Yang-Sheep/adguard-ho
 - 拼多多商品图、高德定位、百度实时路况等**功能直接失效**
 - 微信支付 / 云闪付 / 手机银行**付款卡在「处理中」或提示系统繁忙**（收银台与风控网关被当成广告域拦掉）
 
-上游自带的 `@@` 例外本来是用来修这类误杀的，但本项目「黑名单优先」会把它整条剔除（本次合并共剔除 137 条），所以修不回来。
+上游自带的 `@@` 例外本来是用来修这类误杀的，但本项目「黑名单优先」会把它整条剔除（本次合并共剔除 129 条），所以修不回来。
 
 ### 5.1 它是什么
 
